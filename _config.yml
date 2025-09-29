@@ -1,0 +1,10 @@
+title: "GeomechMotion - FEM (Elementos Finitos)"
+description: "Intros visuales a elementos finitos aplicados a geotecnia."
+
+url: "https://geomechmotion.github.io"
+baseurl: "/fem-intro"
+
+plugins:
+  - jekyll-remote-theme
+
+remote_theme: fongandrew/hydeout

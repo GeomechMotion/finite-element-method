@@ -1,0 +1,12 @@
+- title: "FEM - idea general"
+  desc: "De la forma debil al sistema K u = f (intro)."
+  tags: ["FEM","elementos finitos"]
+  mp4: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+  webm: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+  poster: "/assets/posters/video1.jpg"
+
+- title: "Triangulos T6/T15"
+  desc: "Interpolacion y puntos de integracion (placeholder)."
+  tags: ["FEM","PLAXIS"]
+  embed: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  poster: "/assets/posters/video2.jpg"
